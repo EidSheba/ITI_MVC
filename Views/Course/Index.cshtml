@@ -1,0 +1,41 @@
+﻿@*Index.cshtml*@
+
+@model IEnumerable<ThirdTask.Models.Course>
+    @{
+    ViewData["Title"] = "Courses List";
+    }
+
+    <div class="container mt-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2>Courses</h2>
+            <a asp-action="Create" >
+                <i ></i> Create New Course
+            </a>
+        </div>
+
+        <table >
+            <thead >
+                <tr>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Start Date</th>
+                    <th>End Date</th>
+                   
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var course in Model)
+            {
+                <tr>
+                    <td>@course.Name</td>
+                    <td>@course.Category</td>
+                    <td>@course.StartDate.ToShortDateString()</td>
+                    <td>@course.EndDate.ToShortDateString()</td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@course.Id" >Details</a>
+                    </td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>

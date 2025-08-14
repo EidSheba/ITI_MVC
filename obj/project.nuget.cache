@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "dgSpecHash": "kx79IJupwt0=",
+  "success": false,
+  "projectFilePath": "D:\\Desktop\\Eid Gamil Sheba D03\\ITIMVC\\ThirdTask\\ThirdTask.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "The local source 'C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages' doesn't exist.",
+      "projectPath": "D:\\Desktop\\Eid Gamil Sheba D03\\ITIMVC\\ThirdTask\\ThirdTask.csproj",
+      "filePath": "D:\\Desktop\\Eid Gamil Sheba D03\\ITIMVC\\ThirdTask\\ThirdTask.csproj",
+      "libraryId": "Microsoft.EntityFrameworkCore.SqlServer",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "The local source 'C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages' doesn't exist.",
+      "projectPath": "D:\\Desktop\\Eid Gamil Sheba D03\\ITIMVC\\ThirdTask\\ThirdTask.csproj",
+      "filePath": "D:\\Desktop\\Eid Gamil Sheba D03\\ITIMVC\\ThirdTask\\ThirdTask.csproj",
+      "libraryId": "Microsoft.EntityFrameworkCore",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "The local source 'C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages' doesn't exist.",
+      "projectPath": "D:\\Desktop\\Eid Gamil Sheba D03\\ITIMVC\\ThirdTask\\ThirdTask.csproj",
+      "filePath": "D:\\Desktop\\Eid Gamil Sheba D03\\ITIMVC\\ThirdTask\\ThirdTask.csproj",
+      "libraryId": "Microsoft.EntityFrameworkCore.Tools",
+      "targetGraphs": []
+    }
+  ]
+}
